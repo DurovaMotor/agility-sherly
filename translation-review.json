@@ -1,0 +1,758 @@
+[
+  {
+    "code": "10238",
+    "originalCode": "22132-KBN2-CK",
+    "newCode": "10238",
+    "nameZh": "斜板边件组/3PCS"
+  },
+  {
+    "code": "10239",
+    "originalCode": "61100-LGB5-CK",
+    "newCode": "10239",
+    "nameZh": "前土除"
+  },
+  {
+    "code": "10240",
+    "originalCode": "64302-LGB5-CK",
+    "newCode": "10240",
+    "nameZh": "内箱 前置物箱"
+  },
+  {
+    "code": "10241",
+    "originalCode": "64301-LGB5-CK",
+    "newCode": "10241",
+    "nameZh": "前整流罩"
+  },
+  {
+    "code": "10242",
+    "originalCode": "35102-LDF7-PT",
+    "newCode": "10242",
+    "nameZh": "主开关轴环(电门锁盖)"
+  },
+  {
+    "code": "10362",
+    "originalCode": "30410-LBD6-FC",
+    "newCode": "10362",
+    "nameZh": "C.D.I组"
+  },
+  {
+    "code": "10496",
+    "originalCode": "35010-LDC8-PT",
+    "newCode": "10496",
+    "nameZh": "套锁"
+  },
+  {
+    "code": "10504",
+    "originalCode": "17910-LHM9-PT",
+    "newCode": "10504",
+    "nameZh": "油门线"
+  },
+  {
+    "code": "10505",
+    "originalCode": "17910-LDC8-PT",
+    "newCode": "10505",
+    "nameZh": "油门线"
+  },
+  {
+    "code": "10510",
+    "originalCode": "35010-LDF7-PT",
+    "newCode": "10510",
+    "nameZh": "套锁/国外agility 4T"
+  },
+  {
+    "code": "10513",
+    "originalCode": "28254-GY6-FC-M2",
+    "newCode": "10513",
+    "nameZh": "起动轴衬套21*17.4*13.7"
+  },
+  {
+    "code": "10514",
+    "originalCode": "3360A-ABA-PT",
+    "newCode": "10514",
+    "nameZh": "后转灯灯壳"
+  },
+  {
+    "code": "10753",
+    "originalCode": "18318-LDF7-CK",
+    "newCode": "10753",
+    "nameZh": "排气管护盖"
+  },
+  {
+    "code": "10755",
+    "originalCode": "64304-LGB5-E10-CK",
+    "newCode": "10755",
+    "nameZh": "螺丝盖"
+  },
+  {
+    "code": "10756",
+    "originalCode": "18293-KEBE-PT",
+    "newCode": "10756",
+    "nameZh": "橡胶/调"
+  },
+  {
+    "code": "10757",
+    "originalCode": "77240-LGB5-E10-PT",
+    "newCode": "10757",
+    "nameZh": "座包线 36cm"
+  },
+  {
+    "code": "10758",
+    "originalCode": "50530-LGB5-E10-PT",
+    "newCode": "10758",
+    "nameZh": "侧脚架"
+  },
+  {
+    "code": "10760",
+    "originalCode": "43450-LDC8-PT",
+    "newCode": "10760",
+    "nameZh": "后刹线总成195"
+  },
+  {
+    "code": "10762",
+    "originalCode": "37100-ALC5-M40-CK",
+    "newCode": "10762",
+    "nameZh": "仪表总成"
+  },
+  {
+    "code": "10763",
+    "originalCode": "86202-LGB6-M40-T02-CK",
+    "newCode": "10763",
+    "nameZh": "贴纸 左边 黑色"
+  },
+  {
+    "code": "10764",
+    "originalCode": "86202-LGB6-M40-T01-CK",
+    "newCode": "10764",
+    "nameZh": "贴纸 右边 红色"
+  },
+  {
+    "code": "10765",
+    "originalCode": "1725A-KKD7-E00-CK",
+    "newCode": "10765",
+    "nameZh": "滤清器接口"
+  },
+  {
+    "code": "10766",
+    "originalCode": "1880A-LGB6-E10-CK",
+    "newCode": "10766",
+    "nameZh": "碳罐"
+  },
+  {
+    "code": "10767",
+    "originalCode": "64303-LGBS-E10-N1R-CK",
+    "newCode": "10767",
+    "nameZh": "通风口"
+  },
+  {
+    "code": "10769",
+    "originalCode": "17910-LDF7-PT",
+    "newCode": "10769",
+    "nameZh": "油门线1710+118mm 土耳其"
+  },
+  {
+    "code": "11507",
+    "originalCode": "11394-KUDU-YD",
+    "newCode": "11507",
+    "nameZh": "右曲轴箱盖垫"
+  },
+  {
+    "code": "11517",
+    "originalCode": "11395-LBD6-CK",
+    "newCode": "11517",
+    "nameZh": "左曲轴箱垫片 胶圈"
+  },
+  {
+    "code": "11623",
+    "originalCode": "12191-GY6-CK",
+    "newCode": "11623",
+    "nameZh": "汽缸垫片(下垫)"
+  },
+  {
+    "code": "11627",
+    "originalCode": "12191-LCD4-CK",
+    "newCode": "11627",
+    "nameZh": "汽缸垫片（下垫）"
+  },
+  {
+    "code": "11695",
+    "originalCode": "12211-KCW-ZC",
+    "newCode": "11695",
+    "nameZh": "凸轮轴固定座 单"
+  },
+  {
+    "code": "11704",
+    "originalCode": "12251-GY6-CK",
+    "newCode": "11704",
+    "nameZh": "汽缸头垫片/上垫"
+  },
+  {
+    "code": "11713",
+    "originalCode": "12251-LCD4-CK",
+    "newCode": "11713",
+    "nameZh": "汽缸头垫片/上垫"
+  },
+  {
+    "code": "11869",
+    "originalCode": "13011-KFB7-CK",
+    "newCode": "11869",
+    "nameZh": "活塞环组"
+  },
+  {
+    "code": "11907",
+    "originalCode": "13101-KUDU-CK",
+    "newCode": "11907",
+    "nameZh": "活塞/普"
+  },
+  {
+    "code": "11928",
+    "originalCode": "13111-GY6-CK",
+    "newCode": "11928",
+    "nameZh": "活塞销"
+  },
+  {
+    "code": "11929",
+    "originalCode": "13111-GY6-FC",
+    "newCode": "11929",
+    "nameZh": "活塞销"
+  },
+  {
+    "code": "11976",
+    "originalCode": "14100-LEH2-B50-CK",
+    "newCode": "11976",
+    "nameZh": "凸轮轴/印尼 不包质量"
+  },
+  {
+    "code": "12028",
+    "originalCode": "14401-KUDU-CK",
+    "newCode": "12028",
+    "nameZh": "时规链94"
+  },
+  {
+    "code": "12079",
+    "originalCode": "14431-KUDU-FC",
+    "newCode": "12079",
+    "nameZh": "摇臂"
+  },
+  {
+    "code": "12112",
+    "originalCode": "14510-KUDU-CK",
+    "newCode": "12112",
+    "nameZh": "链条拉力杆/压条23.5cm"
+  },
+  {
+    "code": "12113",
+    "originalCode": "14510-KUDU-PT",
+    "newCode": "12113",
+    "nameZh": "链条拉力杆压条233MM"
+  },
+  {
+    "code": "12132",
+    "originalCode": "14610-KUDU-CK",
+    "newCode": "12132",
+    "nameZh": "链条导件/压条24cm"
+  },
+  {
+    "code": "12225",
+    "originalCode": "15100-KUDU-FC",
+    "newCode": "12225",
+    "nameZh": "机油泵"
+  },
+  {
+    "code": "12229",
+    "originalCode": "15133-LDC5-CK",
+    "newCode": "12229",
+    "nameZh": "机油泵齿"
+  },
+  {
+    "code": "12346",
+    "originalCode": "1680B-XMA-PT",
+    "newCode": "12346",
+    "nameZh": "汽油泵马达/燃油泵 YJ3015L"
+  },
+  {
+    "code": "12454",
+    "originalCode": "17211-KEC6-FC-DC",
+    "newCode": "12454",
+    "nameZh": "空气滤芯器/滤芯"
+  },
+  {
+    "code": "12573",
+    "originalCode": "17910-LDF7-CK",
+    "newCode": "12573",
+    "nameZh": "油门线1710+118mm 土耳其"
+  },
+  {
+    "code": "12613",
+    "originalCode": "18306-LDF7-PT",
+    "newCode": "12613",
+    "nameZh": "排气管后盖"
+  },
+  {
+    "code": "12680",
+    "originalCode": "18318-LLF5-CK",
+    "newCode": "12680",
+    "nameZh": "排气管护热盖"
+  },
+  {
+    "code": "12681",
+    "originalCode": "18318-LLF5-PT",
+    "newCode": "12681",
+    "nameZh": "排气管护盖"
+  },
+  {
+    "code": "12735",
+    "originalCode": "19510-GY50-FC",
+    "newCode": "12735",
+    "nameZh": "风叶"
+  },
+  {
+    "code": "12850",
+    "originalCode": "22110-KUDU-CK",
+    "newCode": "12850",
+    "nameZh": "滑动式驱动盘"
+  },
+  {
+    "code": "12851",
+    "originalCode": "22110-KUDU-SQ",
+    "newCode": "12851",
+    "nameZh": "驱动盘总/带叶，肖"
+  },
+  {
+    "code": "12857",
+    "originalCode": "2211A-50cc-SQ",
+    "newCode": "12857",
+    "nameZh": "驱动盘总成"
+  },
+  {
+    "code": "12902",
+    "originalCode": "22121-KKD7-CK",
+    "newCode": "12902",
+    "nameZh": "离合珠/配重滚子14g"
+  },
+  {
+    "code": "13008",
+    "originalCode": "2301A-FIDDLE-SQ",
+    "newCode": "13008",
+    "nameZh": "皮带轮组/台湾皮/无盖"
+  },
+  {
+    "code": "13012",
+    "originalCode": "2301A-GY50-QJ",
+    "newCode": "13012",
+    "nameZh": "从动皮带轮组/50C"
+  },
+  {
+    "code": "13013",
+    "originalCode": "2301A-GY50-SQ",
+    "newCode": "13013",
+    "nameZh": "从动皮带轮组"
+  },
+  {
+    "code": "13030",
+    "originalCode": "2301A-LDF7-CK",
+    "newCode": "13030",
+    "nameZh": "从动皮带轮组"
+  },
+  {
+    "code": "13110",
+    "originalCode": "23100-KEC4-BD",
+    "newCode": "13110",
+    "nameZh": "驱动皮带781*20*30"
+  },
+  {
+    "code": "13111",
+    "originalCode": "23100-KEC4-PT",
+    "newCode": "13111",
+    "nameZh": "驱动皮带781*20*30"
+  },
+  {
+    "code": "13279",
+    "originalCode": "28250-LDF7-PT",
+    "newCode": "13279",
+    "nameZh": "起动轴/起动扇齿"
+  },
+  {
+    "code": "13330",
+    "originalCode": "30400-LKE9-LEJ3-CK",
+    "newCode": "13330",
+    "nameZh": "C.D.I组 不三包"
+  },
+  {
+    "code": "13358",
+    "originalCode": "30510-T3D-ZFZK",
+    "newCode": "13358",
+    "nameZh": "高压包+帽"
+  },
+  {
+    "code": "13482",
+    "originalCode": "31210-GFY6-CK",
+    "newCode": "13482",
+    "nameZh": "起动马达 3E"
+  },
+  {
+    "code": "13490",
+    "originalCode": "31210-GY6-CMK-新",
+    "newCode": "13490",
+    "nameZh": "起动马达/新款"
+  },
+  {
+    "code": "13557",
+    "originalCode": "31600-KUDU-SX",
+    "newCode": "13557",
+    "nameZh": "整流器（硅）"
+  },
+  {
+    "code": "13560",
+    "originalCode": "31600-LFC2-CK",
+    "newCode": "13560",
+    "nameZh": "整流器（硅）"
+  },
+  {
+    "code": "13726",
+    "originalCode": "33400-LGB5-PT",
+    "newCode": "13726",
+    "nameZh": "前方向灯组 前转灯"
+  },
+  {
+    "code": "13775",
+    "originalCode": "33600-ABA-PT",
+    "newCode": "13775",
+    "nameZh": "后转灯"
+  },
+  {
+    "code": "13776",
+    "originalCode": "33600-ABA-XS-SYM",
+    "newCode": "13776",
+    "nameZh": "后转灯 后方向灯"
+  },
+  {
+    "code": "13798",
+    "originalCode": "33700-LGB5-PT",
+    "newCode": "13798",
+    "nameZh": "尾灯组/国内版 哥伦比亚"
+  },
+  {
+    "code": "13813",
+    "originalCode": "3370A-LGB5-CK",
+    "newCode": "13813",
+    "nameZh": "尾灯组"
+  },
+  {
+    "code": "13851",
+    "originalCode": "35010-LDF7-CK",
+    "newCode": "13851",
+    "nameZh": "套锁/国外agility"
+  },
+  {
+    "code": "14001",
+    "originalCode": "35150-2008-FC",
+    "newCode": "14001",
+    "nameZh": "右开关组"
+  },
+  {
+    "code": "14060",
+    "originalCode": "3520A-LGB5-CK",
+    "newCode": "14060",
+    "nameZh": "左开关/左牛总"
+  },
+  {
+    "code": "14061",
+    "originalCode": "35210-2008-FC",
+    "newCode": "14061",
+    "nameZh": "左开关组"
+  },
+  {
+    "code": "14105",
+    "originalCode": "35850-FID-ZFZK",
+    "newCode": "14105",
+    "nameZh": "起动继电器"
+  },
+  {
+    "code": "14107",
+    "originalCode": "35850-GFY6-CK",
+    "newCode": "14107",
+    "nameZh": "起动继电器"
+  },
+  {
+    "code": "14528",
+    "originalCode": "4312A-KUDU-CK",
+    "newCode": "14528",
+    "nameZh": "刹车皮/后刹车鞋组"
+  },
+  {
+    "code": "14536",
+    "originalCode": "43351-LFB5-E80-CK",
+    "newCode": "14536",
+    "nameZh": "后刹车圆盘"
+  },
+  {
+    "code": "14552",
+    "originalCode": "43450-LGA5-CK",
+    "newCode": "14552",
+    "nameZh": "后刹线/手总长189cm 173cm"
+  },
+  {
+    "code": "14688",
+    "originalCode": "44830-KUDU-CK",
+    "newCode": "14688",
+    "nameZh": "里程线(米线)碟刹"
+  },
+  {
+    "code": "14732",
+    "originalCode": "45105-LFC2-FA305-PTA",
+    "newCode": "14732",
+    "nameZh": "刹车皮/碟刹"
+  },
+  {
+    "code": "14770",
+    "originalCode": "45120-KCW-ZFZK",
+    "newCode": "14770",
+    "nameZh": "刹车皮"
+  },
+  {
+    "code": "14804",
+    "originalCode": "45121-LGB5-KYMCO",
+    "newCode": "14804",
+    "nameZh": "前碟刹盘 刹车圆盘"
+  },
+  {
+    "code": "14872",
+    "originalCode": "45200-kudu-ck",
+    "newCode": "14872",
+    "nameZh": "前刹车卡钳/下泵"
+  },
+  {
+    "code": "15003",
+    "originalCode": "50300-FID-ZFZK",
+    "newCode": "15003",
+    "nameZh": "波盘/英制"
+  },
+  {
+    "code": "15177",
+    "originalCode": "5071A-LDA6-CK",
+    "newCode": "15177",
+    "nameZh": "右后踏杆组"
+  },
+  {
+    "code": "15300",
+    "originalCode": "52400-LDF7-CK",
+    "newCode": "15300",
+    "nameZh": "后叉/后避震 350MM"
+  },
+  {
+    "code": "15301",
+    "originalCode": "52400-LDF7-TB",
+    "newCode": "15301",
+    "nameZh": "后叉/后避震 350MM"
+  },
+  {
+    "code": "15423",
+    "originalCode": "53178-KXCX-CK",
+    "newCode": "15423",
+    "nameZh": "左牛角/左拉杆agility国外"
+  },
+  {
+    "code": "15424",
+    "originalCode": "53178-LGB6-CK",
+    "newCode": "15424",
+    "nameZh": "左拉杆（左牛角）国内版"
+  },
+  {
+    "code": "15474",
+    "originalCode": "5317B-KUDU-PT",
+    "newCode": "15474",
+    "nameZh": "左拉杆组（左牛总）无镜码手柄电镀"
+  },
+  {
+    "code": "15493",
+    "originalCode": "53200-ALJ9-CK",
+    "newCode": "15493",
+    "nameZh": "三星/方向柱"
+  },
+  {
+    "code": "16015",
+    "originalCode": "77200-LDF7-CK",
+    "newCode": "16015",
+    "nameZh": "座垫 座包"
+  },
+  {
+    "code": "16074",
+    "originalCode": "80105-LGB5-PT",
+    "newCode": "16074",
+    "nameZh": "后土除/上牌"
+  },
+  {
+    "code": "16316",
+    "originalCode": "8612-31-LHM6-CK",
+    "newCode": "16316",
+    "nameZh": "前护盖右左贴纸"
+  },
+  {
+    "code": "16323",
+    "originalCode": "8623-21-LHM6-CK",
+    "newCode": "16323",
+    "nameZh": "左右边盖贴纸"
+  },
+  {
+    "code": "16352",
+    "originalCode": "88110-LGA5-CK",
+    "newCode": "16352",
+    "nameZh": "右后视镜/古刹"
+  },
+  {
+    "code": "16406",
+    "originalCode": "88120-LGA5-CK",
+    "newCode": "16406",
+    "nameZh": "左后视镜/古刹"
+  },
+  {
+    "code": "16418",
+    "originalCode": "9000A-KTDT-PT",
+    "newCode": "16418",
+    "nameZh": "光阳左盖螺栓+胶圈"
+  },
+  {
+    "code": "16631",
+    "originalCode": "53205-LCB9-C10-CK",
+    "newCode": "16631",
+    "nameZh": "前把手盖（灯箱）各色"
+  },
+  {
+    "code": "16633",
+    "originalCode": "64301-LCB9-C10-CK",
+    "newCode": "16633",
+    "nameZh": "前挡板/前大板/各色"
+  },
+  {
+    "code": "16669",
+    "originalCode": "33400-LCB9-PT",
+    "newCode": "16669",
+    "nameZh": "前方向灯组 前转灯"
+  },
+  {
+    "code": "16670",
+    "originalCode": "33100-LCB9-PT",
+    "newCode": "16670",
+    "nameZh": "前大灯/国外版"
+  },
+  {
+    "code": "16671",
+    "originalCode": "33700-LCB9-PT",
+    "newCode": "16671",
+    "nameZh": "尾灯组/出口版"
+  },
+  {
+    "code": "16672",
+    "originalCode": "61100-LDC8-PT",
+    "newCode": "16672",
+    "nameZh": "前土除/各色/出口版"
+  },
+  {
+    "code": "16703",
+    "originalCode": "43351-LFC3-E80-CK-KYM",
+    "newCode": "16703",
+    "nameZh": "后刹车圆盘"
+  },
+  {
+    "code": "16714",
+    "originalCode": "43351-LFC3-PT",
+    "newCode": "16714",
+    "nameZh": "后碟刹盘 刹车圆盘"
+  },
+  {
+    "code": "16715",
+    "originalCode": "45351-LFC2-PT",
+    "newCode": "16715",
+    "nameZh": "刹车圆盘 前"
+  },
+  {
+    "code": "16740",
+    "originalCode": "43351-LFC3-CK",
+    "newCode": "16740",
+    "nameZh": "后刹车圆盘240"
+  },
+  {
+    "code": "16741",
+    "originalCode": "12211-KUDU-PT",
+    "newCode": "16741",
+    "nameZh": "凸轮轴固定座总成"
+  },
+  {
+    "code": "16784",
+    "originalCode": "53200-LEJ2-CK",
+    "newCode": "16784",
+    "nameZh": "方向柱（下三星）"
+  },
+  {
+    "code": "16832",
+    "originalCode": "77235-KGC4-CK",
+    "newCode": "16832",
+    "nameZh": "座包锁扣"
+  },
+  {
+    "code": "16866",
+    "originalCode": "50613-LGB5-E10-N1R-PT",
+    "newCode": "16866",
+    "nameZh": "车底盖"
+  },
+  {
+    "code": "16867",
+    "originalCode": "81131-LEC5-PT",
+    "newCode": "16867",
+    "nameZh": "前置物箱 内箱"
+  },
+  {
+    "code": "16868",
+    "originalCode": "80106-LDC8-PT",
+    "newCode": "16868",
+    "nameZh": "后挡泥板连接件/PP"
+  },
+  {
+    "code": "16907",
+    "originalCode": "5071A-LDA6-PT",
+    "newCode": "16907",
+    "nameZh": "脚踏板杆群组"
+  },
+  {
+    "code": "16909",
+    "originalCode": "88110-LGA5-PT",
+    "newCode": "16909",
+    "nameZh": "左+右后视镜/古刹"
+  },
+  {
+    "code": "16916",
+    "originalCode": "33702-LCB9-PT",
+    "newCode": "16916",
+    "nameZh": "尾灯壳/出口版"
+  },
+  {
+    "code": "16917",
+    "originalCode": "18318-LDF7-PT",
+    "newCode": "16917",
+    "nameZh": "排气管护盖"
+  },
+  {
+    "code": "17023",
+    "originalCode": "53200-LFC2-CK",
+    "newCode": "17023",
+    "nameZh": "方向柱（下三星）"
+  },
+  {
+    "code": "17028",
+    "originalCode": "14431-KUDU-CK",
+    "newCode": "17028",
+    "nameZh": "摇臂"
+  },
+  {
+    "code": "17093",
+    "originalCode": "23100-KEC4-PT-A",
+    "newCode": "17093",
+    "nameZh": "781驱动皮带/纺伦材质"
+  },
+  {
+    "code": "17143",
+    "originalCode": "43450-LDF7-PT",
+    "newCode": "17143",
+    "nameZh": "后刹线187cm土耳其总长198"
+  }
+]
